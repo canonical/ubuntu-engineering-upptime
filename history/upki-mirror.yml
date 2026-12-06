@@ -1,7 +1,7 @@
 url: https://upki.ubuntu.com/intermediates/manifest.json
-status: down
-code: 503
-responseTime: 15287
-lastUpdated: 2026-12-06T03:56:38.803Z
+status: up
+code: 200
+responseTime: 14774
+lastUpdated: 2026-12-06T04:21:02.798Z
 startTime: 2026-03-13T19:43:42.524Z
 generator: Upptime <https://github.com/upptime/upptime>
