@@ -86,11 +86,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/autopkgtest.ubuntu.com.ico",
     "slug": "autopkgtest",
     "status": "up",
-    "uptime": "44.48%",
+    "uptime": "44.49%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "99.78%",
-    "uptimeMonth": "42.14%",
-    "uptimeYear": "44.48%",
+    "uptimeMonth": "42.28%",
+    "uptimeYear": "44.49%",
     "time": 2117,
     "timeDay": 1358,
     "timeWeek": 2049,
@@ -281,11 +281,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/autopkgtest.staging.ubuntu.com.ico",
     "slug": "autopkgtest-staging",
     "status": "up",
-    "uptime": "50.44%",
+    "uptime": "50.45%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "42.19%",
-    "uptimeYear": "50.44%",
+    "uptimeMonth": "42.33%",
+    "uptimeYear": "50.45%",
     "time": 933,
     "timeDay": 1285,
     "timeWeek": 1378,
@@ -596,9 +596,9 @@
     "slug": "geonames",
     "status": "up",
     "uptime": "93.87%",
-    "uptimeDay": "99.21%",
-    "uptimeWeek": "99.89%",
-    "uptimeMonth": "99.59%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "99.61%",
     "uptimeYear": "93.87%",
     "time": 2579,
     "timeDay": 12309,
@@ -666,8 +666,7 @@
       "2026-10-30": 1440,
       "2026-10-29": 1440,
       "2026-10-28": 1430,
-      "2026-11-11": 170,
-      "2026-12-08": 11
+      "2026-11-11": 170
     }
   },
   {
@@ -675,11 +674,11 @@
     "url": "https://launchpad-retracer.ubuntu.com/",
     "icon": "https://icons.duckduckgo.com/ip3/launchpad-retracer.ubuntu.com.ico",
     "slug": "lp-retracers",
-    "status": "up",
+    "status": "down",
     "uptime": "96.38%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.62%",
+    "uptimeDay": "99.85%",
+    "uptimeWeek": "99.98%",
+    "uptimeMonth": "99.61%",
     "uptimeYear": "96.38%",
     "time": 3288,
     "timeDay": 12630,
@@ -711,7 +710,8 @@
       "2026-10-21": 254,
       "2026-10-22": 99,
       "2026-10-23": 84,
-      "2026-11-11": 168
+      "2026-11-11": 168,
+      "2026-12-08": 2
     }
   },
   {
@@ -844,9 +844,9 @@
     "slug": "packages",
     "status": "up",
     "uptime": "97.88%",
-    "uptimeDay": "99.36%",
-    "uptimeWeek": "99.91%",
-    "uptimeMonth": "99.61%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "99.63%",
     "uptimeYear": "97.88%",
     "time": 5392,
     "timeDay": 16294,
@@ -893,8 +893,7 @@
       "2026-10-22": 80,
       "2026-10-23": 152,
       "2026-10-27": 23,
-      "2026-11-11": 164,
-      "2026-12-08": 9
+      "2026-11-11": 164
     }
   },
   {
