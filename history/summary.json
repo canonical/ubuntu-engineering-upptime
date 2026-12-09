@@ -87,8 +87,8 @@
     "slug": "autopkgtest",
     "status": "down",
     "uptime": "44.69%",
-    "uptimeDay": "99.20%",
-    "uptimeWeek": "99.66%",
+    "uptimeDay": "96.45%",
+    "uptimeWeek": "99.27%",
     "uptimeMonth": "45.56%",
     "uptimeYear": "44.69%",
     "time": 2118,
@@ -273,7 +273,7 @@
       "2026-07-19": 1440,
       "2026-07-18": 1440,
       "2026-12-04": 22,
-      "2026-12-09": 12
+      "2026-12-09": 51
     }
   },
   {
@@ -281,17 +281,17 @@
     "url": "https://autopkgtest.staging.ubuntu.com/",
     "icon": "https://icons.duckduckgo.com/ip3/autopkgtest.staging.ubuntu.com.ico",
     "slug": "autopkgtest-staging",
-    "status": "down",
+    "status": "up",
     "uptime": "50.63%",
-    "uptimeDay": "99.57%",
-    "uptimeWeek": "99.94%",
-    "uptimeMonth": "45.62%",
+    "uptimeDay": "97.13%",
+    "uptimeWeek": "99.59%",
+    "uptimeMonth": "45.63%",
     "uptimeYear": "50.63%",
-    "time": 935,
-    "timeDay": 1471,
-    "timeWeek": 1390,
-    "timeMonth": 887,
-    "timeYear": 935,
+    "time": 943,
+    "timeDay": 2396,
+    "timeWeek": 1631,
+    "timeMonth": 963,
+    "timeYear": 943,
     "dailyMinutesDown": {
       "2026-03-14": 18,
       "2026-03-25": 26,
@@ -442,7 +442,7 @@
       "2026-08-02": 1440,
       "2026-08-01": 1440,
       "2026-07-31": 718,
-      "2026-12-09": 6
+      "2026-12-09": 41
     }
   },
   {
@@ -943,7 +943,7 @@
     "uptime": "97.00%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "97.07%",
+    "uptimeMonth": "97.16%",
     "uptimeYear": "97.00%",
     "time": 4009,
     "timeDay": 1891,
@@ -1003,7 +1003,7 @@
     "uptime": "97.04%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "97.66%",
+    "uptimeMonth": "97.73%",
     "uptimeYear": "97.04%",
     "time": 3513,
     "timeDay": 584,
