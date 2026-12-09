@@ -87,8 +87,8 @@
     "slug": "autopkgtest",
     "status": "down",
     "uptime": "44.67%",
-    "uptimeDay": "80.33%",
-    "uptimeWeek": "96.97%",
+    "uptimeDay": "79.34%",
+    "uptimeWeek": "96.83%",
     "uptimeMonth": "45.73%",
     "uptimeYear": "44.67%",
     "time": 2127,
@@ -273,7 +273,7 @@
       "2026-07-19": 1440,
       "2026-07-18": 1440,
       "2026-12-04": 22,
-      "2026-12-09": 283
+      "2026-12-09": 297
     }
   },
   {
@@ -281,11 +281,11 @@
     "url": "https://autopkgtest.staging.ubuntu.com/",
     "icon": "https://icons.duckduckgo.com/ip3/autopkgtest.staging.ubuntu.com.ico",
     "slug": "autopkgtest-staging",
-    "status": "up",
+    "status": "down",
     "uptime": "50.63%",
-    "uptimeDay": "86.39%",
-    "uptimeWeek": "98.06%",
-    "uptimeMonth": "45.98%",
+    "uptimeDay": "86.26%",
+    "uptimeWeek": "98.04%",
+    "uptimeMonth": "46.01%",
     "uptimeYear": "50.63%",
     "time": 1134,
     "timeDay": 12751,
@@ -442,7 +442,7 @@
       "2026-08-02": 1440,
       "2026-08-01": 1440,
       "2026-07-31": 718,
-      "2026-12-09": 196
+      "2026-12-09": 198
     }
   },
   {
@@ -503,11 +503,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/debuginfod.ubuntu.com.ico",
     "slug": "debug-info-d",
     "status": "up",
-    "uptime": "99.29%",
+    "uptime": "99.30%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.60%",
-    "uptimeYear": "99.29%",
+    "uptimeYear": "99.30%",
     "time": 6217,
     "timeDay": 15184,
     "timeWeek": 10066,
@@ -943,7 +943,7 @@
     "uptime": "97.01%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "97.86%",
+    "uptimeMonth": "97.90%",
     "uptimeYear": "97.01%",
     "time": 4009,
     "timeDay": 1891,
@@ -1003,7 +1003,7 @@
     "uptime": "97.04%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "98.43%",
+    "uptimeMonth": "98.46%",
     "uptimeYear": "97.04%",
     "time": 3513,
     "timeDay": 584,
