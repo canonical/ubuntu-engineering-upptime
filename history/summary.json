@@ -87,8 +87,8 @@
     "slug": "autopkgtest",
     "status": "down",
     "uptime": "44.68%",
-    "uptimeDay": "92.05%",
-    "uptimeWeek": "98.64%",
+    "uptimeDay": "90.53%",
+    "uptimeWeek": "98.43%",
     "uptimeMonth": "45.56%",
     "uptimeYear": "44.68%",
     "time": 2118,
@@ -273,7 +273,7 @@
       "2026-07-19": 1440,
       "2026-07-18": 1440,
       "2026-12-04": 22,
-      "2026-12-09": 114
+      "2026-12-09": 136
     }
   },
   {
@@ -281,11 +281,11 @@
     "url": "https://autopkgtest.staging.ubuntu.com/",
     "icon": "https://icons.duckduckgo.com/ip3/autopkgtest.staging.ubuntu.com.ico",
     "slug": "autopkgtest-staging",
-    "status": "up",
+    "status": "down",
     "uptime": "50.64%",
-    "uptimeDay": "97.13%",
-    "uptimeWeek": "99.59%",
-    "uptimeMonth": "45.77%",
+    "uptimeDay": "96.56%",
+    "uptimeWeek": "99.51%",
+    "uptimeMonth": "45.81%",
     "uptimeYear": "50.64%",
     "time": 1127,
     "timeDay": 19847,
@@ -442,7 +442,7 @@
       "2026-08-02": 1440,
       "2026-08-01": 1440,
       "2026-07-31": 718,
-      "2026-12-09": 41
+      "2026-12-09": 49
     }
   },
   {
@@ -943,7 +943,7 @@
     "uptime": "97.01%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "97.31%",
+    "uptimeMonth": "97.36%",
     "uptimeYear": "97.01%",
     "time": 4009,
     "timeDay": 1891,
@@ -1003,7 +1003,7 @@
     "uptime": "97.04%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "97.87%",
+    "uptimeMonth": "97.92%",
     "uptimeYear": "97.04%",
     "time": 3513,
     "timeDay": 584,
@@ -1097,12 +1097,12 @@
     "slug": "ubuntu-metrics",
     "status": "up",
     "uptime": "97.13%",
-    "uptimeDay": "99.27%",
-    "uptimeWeek": "99.90%",
-    "uptimeMonth": "99.62%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "99.64%",
     "uptimeYear": "97.13%",
     "time": 3117,
-    "timeDay": 12173,
+    "timeDay": 11808,
     "timeWeek": 11893,
     "timeMonth": 6448,
     "timeYear": 3117,
@@ -1125,8 +1125,7 @@
       "2026-10-21": 62,
       "2026-10-22": 600,
       "2026-10-23": 568,
-      "2026-11-11": 158,
-      "2026-12-09": 10
+      "2026-11-11": 158
     }
   },
   {
