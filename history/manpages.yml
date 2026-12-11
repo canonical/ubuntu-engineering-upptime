@@ -1,7 +1,7 @@
 url: https://manpages.ubuntu.com/
-status: up
-code: 200
-responseTime: 8664
-lastUpdated: 2026-12-11T10:25:56.342Z
+status: down
+code: 503
+responseTime: 17941
+lastUpdated: 2026-12-11T12:02:08.158Z
 startTime: 2026-03-13T19:43:26.520Z
 generator: Upptime <https://github.com/upptime/upptime>
