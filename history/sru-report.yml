@@ -1,7 +1,7 @@
 url: https://ubuntu-archive-team.ubuntu.com/pending-sru.html
-status: down
-code: 503
-responseTime: 216
-lastUpdated: 2026-12-14T06:00:42.934Z
+status: up
+code: 200
+responseTime: 2007
+lastUpdated: 2026-12-14T07:04:51.472Z
 startTime: 2026-03-13T19:43:38.211Z
 generator: Upptime <https://github.com/upptime/upptime>
