@@ -89,7 +89,7 @@
     "uptime": "45.69%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "96.78%",
-    "uptimeMonth": "62.50%",
+    "uptimeMonth": "62.53%",
     "uptimeYear": "45.69%",
     "time": 2256,
     "timeDay": 870,
@@ -285,7 +285,7 @@
     "uptime": "51.54%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "97.74%",
-    "uptimeMonth": "62.77%",
+    "uptimeMonth": "62.80%",
     "uptimeYear": "51.54%",
     "time": 1142,
     "timeDay": 1060,
@@ -907,10 +907,10 @@
     "url": "http://sponsoring-reports.ubuntu.com/",
     "icon": "https://icons.duckduckgo.com/ip3/sponsoring-reports.ubuntu.com.ico",
     "slug": "sponsoring-report",
-    "status": "up",
+    "status": "down",
     "uptime": "98.58%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.86%",
+    "uptimeWeek": "99.98%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "98.58%",
     "time": 4170,
@@ -936,7 +936,8 @@
       "2026-10-22": 88,
       "2026-10-23": 350,
       "2026-10-24": 244,
-      "2026-11-11": 162
+      "2026-11-11": 162,
+      "2026-12-14": 2
     }
   },
   {
