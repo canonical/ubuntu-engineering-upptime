@@ -89,7 +89,7 @@
     "uptime": "45.87%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "96.78%",
-    "uptimeMonth": "65.55%",
+    "uptimeMonth": "65.56%",
     "uptimeYear": "45.87%",
     "time": 2253,
     "timeDay": 1051,
@@ -285,7 +285,7 @@
     "uptime": "51.70%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "97.74%",
-    "uptimeMonth": "65.83%",
+    "uptimeMonth": "65.84%",
     "uptimeYear": "51.70%",
     "time": 1143,
     "timeDay": 1453,
@@ -724,9 +724,9 @@
     "slug": "manpages",
     "status": "down",
     "uptime": "93.42%",
-    "uptimeDay": "97.67%",
-    "uptimeWeek": "98.88%",
-    "uptimeMonth": "95.03%",
+    "uptimeDay": "97.38%",
+    "uptimeWeek": "98.84%",
+    "uptimeMonth": "95.02%",
     "uptimeYear": "93.42%",
     "time": 4413,
     "timeDay": 13127,
@@ -784,7 +784,7 @@
       "2026-12-10": 32,
       "2026-12-11": 32,
       "2026-12-14": 15,
-      "2026-12-15": 34
+      "2026-12-15": 38
     }
   },
   {
@@ -849,17 +849,17 @@
     "url": "http://packages.ubuntu.com/",
     "icon": "https://icons.duckduckgo.com/ip3/packages.ubuntu.com.ico",
     "slug": "packages",
-    "status": "down",
+    "status": "up",
     "uptime": "97.94%",
-    "uptimeDay": "99.91%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.72%",
+    "uptimeWeek": "99.96%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "97.94%",
-    "time": 5806,
-    "timeDay": 19425,
-    "timeWeek": 19575,
-    "timeMonth": 14345,
-    "timeYear": 5806,
+    "time": 5833,
+    "timeDay": 18320,
+    "timeWeek": 19286,
+    "timeMonth": 14390,
+    "timeYear": 5833,
     "dailyMinutesDown": {
       "2026-03-13": 30,
       "2026-03-28": 198,
@@ -901,7 +901,7 @@
       "2026-10-23": 152,
       "2026-10-27": 23,
       "2026-11-11": 164,
-      "2026-12-15": 1
+      "2026-12-15": 4
     }
   },
   {
