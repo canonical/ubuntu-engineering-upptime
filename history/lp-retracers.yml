@@ -1,7 +1,7 @@
 url: https://launchpad-retracer.ubuntu.com/
-status: down
-code: 503
-responseTime: 9609
-lastUpdated: 2026-12-17T02:38:56.526Z
+status: up
+code: 200
+responseTime: 10295
+lastUpdated: 2026-12-17T02:44:14.420Z
 startTime: 2026-03-13T19:43:25.479Z
 generator: Upptime <https://github.com/upptime/upptime>
