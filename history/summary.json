@@ -792,17 +792,17 @@
     "url": "https://merges.ubuntu.com/",
     "icon": "https://icons.duckduckgo.com/ip3/merges.ubuntu.com.ico",
     "slug": "merge-o-matic",
-    "status": "down",
+    "status": "up",
     "uptime": "97.23%",
-    "uptimeDay": "99.90%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.84%",
+    "uptimeWeek": "99.98%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "97.23%",
-    "time": 4008,
-    "timeDay": 622,
-    "timeWeek": 6598,
-    "timeMonth": 6972,
-    "timeYear": 4008,
+    "time": 4000,
+    "timeDay": 677,
+    "timeWeek": 5865,
+    "timeMonth": 6793,
+    "timeYear": 4000,
     "dailyMinutesDown": {
       "2026-03-16": 298,
       "2026-03-17": 144,
@@ -842,7 +842,7 @@
       "2026-10-22": 160,
       "2026-10-23": 93,
       "2026-11-11": 165,
-      "2026-12-20": 1
+      "2026-12-20": 2
     }
   },
   {
