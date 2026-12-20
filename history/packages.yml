@@ -1,7 +1,7 @@
 url: http://packages.ubuntu.com/
-status: down
-code: 503
-responseTime: 11072
-lastUpdated: 2026-12-20T16:41:34.474Z
+status: up
+code: 200
+responseTime: 10908
+lastUpdated: 2026-12-20T16:45:31.246Z
 startTime: 2026-03-13T19:43:36.168Z
 generator: Upptime <https://github.com/upptime/upptime>
