@@ -1107,17 +1107,17 @@
     "url": "https://ubuntu-release.kpi.ubuntu.com",
     "icon": "https://icons.duckduckgo.com/ip3/ubuntu-release.kpi.ubuntu.com.ico",
     "slug": "ubuntu-metrics",
-    "status": "down",
+    "status": "up",
     "uptime": "97.25%",
-    "uptimeDay": "97.48%",
-    "uptimeWeek": "99.64%",
+    "uptimeDay": "97.42%",
+    "uptimeWeek": "99.63%",
     "uptimeMonth": "99.92%",
     "uptimeYear": "97.25%",
-    "time": 3243,
-    "timeDay": 3392,
-    "timeWeek": 4072,
-    "timeMonth": 7408,
-    "timeYear": 3243,
+    "time": 3235,
+    "timeDay": 2778,
+    "timeWeek": 3810,
+    "timeMonth": 7242,
+    "timeYear": 3235,
     "dailyMinutesDown": {
       "2026-05-01": 615,
       "2026-05-02": 118,
@@ -1139,7 +1139,7 @@
       "2026-10-23": 568,
       "2026-11-11": 158,
       "2026-12-21": 32,
-      "2026-12-22": 4
+      "2026-12-22": 5
     }
   },
   {
