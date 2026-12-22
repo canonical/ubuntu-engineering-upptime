@@ -1,7 +1,7 @@
 url: https://ddebs.ubuntu.com/
-status: down
-code: 503
-responseTime: 5468
-lastUpdated: 2026-12-22T20:16:05.292Z
+status: up
+code: 200
+responseTime: 627
+lastUpdated: 2026-12-22T20:23:04.601Z
 startTime: 2026-03-13T19:43:22.294Z
 generator: Upptime <https://github.com/upptime/upptime>
