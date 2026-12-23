@@ -285,7 +285,7 @@
     "uptime": "52.97%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "90.36%",
+    "uptimeMonth": "90.37%",
     "uptimeYear": "52.97%",
     "time": 1148,
     "timeDay": 1131,
@@ -1192,17 +1192,17 @@
     "url": "https://upki.ubuntu.com/intermediates/manifest.json",
     "icon": "https://icons.duckduckgo.com/ip3/upki.ubuntu.com.ico",
     "slug": "upki-mirror",
-    "status": "down",
+    "status": "up",
     "uptime": "85.78%",
-    "uptimeDay": "99.94%",
-    "uptimeWeek": "99.35%",
+    "uptimeDay": "99.88%",
+    "uptimeWeek": "99.34%",
     "uptimeMonth": "99.79%",
     "uptimeYear": "85.78%",
-    "time": 4345,
-    "timeDay": 729,
-    "timeWeek": 5759,
-    "timeMonth": 7862,
-    "timeYear": 4345,
+    "time": 4334,
+    "timeDay": 732,
+    "timeWeek": 5400,
+    "timeMonth": 7684,
+    "timeYear": 4334,
     "dailyMinutesDown": {
       "2026-04-09": 626,
       "2026-04-08": 1440,
@@ -1267,7 +1267,7 @@
       "2026-12-18": 18,
       "2026-12-20": 16,
       "2026-12-21": 30,
-      "2026-12-23": 1
+      "2026-12-23": 2
     }
   },
   {
