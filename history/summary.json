@@ -282,11 +282,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/autopkgtest.staging.ubuntu.com.ico",
     "slug": "autopkgtest-staging",
     "status": "up",
-    "uptime": "53.90%",
+    "uptime": "53.91%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.48%",
-    "uptimeYear": "53.90%",
+    "uptimeYear": "53.91%",
     "time": 1151,
     "timeDay": 0,
     "timeWeek": 1326,
@@ -684,12 +684,12 @@
     "url": "https://launchpad-retracer.ubuntu.com/",
     "icon": "https://icons.duckduckgo.com/ip3/launchpad-retracer.ubuntu.com.ico",
     "slug": "lp-retracers",
-    "status": "up",
-    "uptime": "96.62%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "99.36%",
-    "uptimeMonth": "99.85%",
-    "uptimeYear": "96.62%",
+    "status": "down",
+    "uptime": "96.61%",
+    "uptimeDay": "98.43%",
+    "uptimeWeek": "99.13%",
+    "uptimeMonth": "99.80%",
+    "uptimeYear": "96.61%",
     "time": 3656,
     "timeDay": 0,
     "timeWeek": 5781,
@@ -723,7 +723,8 @@
       "2026-11-11": 168,
       "2026-12-23": 15,
       "2026-12-26": 42,
-      "2026-12-25": 7
+      "2026-12-25": 7,
+      "2026-12-28": 23
     }
   },
   {
@@ -864,11 +865,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/packages.ubuntu.com.ico",
     "slug": "packages",
     "status": "down",
-    "uptime": "98.02%",
-    "uptimeDay": "99.28%",
-    "uptimeWeek": "99.55%",
-    "uptimeMonth": "99.84%",
-    "uptimeYear": "98.02%",
+    "uptime": "98.01%",
+    "uptimeDay": "97.27%",
+    "uptimeWeek": "99.26%",
+    "uptimeMonth": "99.78%",
+    "uptimeYear": "98.01%",
     "time": 6183,
     "timeDay": 14545,
     "timeWeek": 10565,
@@ -917,7 +918,7 @@
       "2026-11-11": 164,
       "2026-12-20": 23,
       "2026-12-26": 35,
-      "2026-12-28": 10
+      "2026-12-28": 39
     }
   },
   {
@@ -927,9 +928,9 @@
     "slug": "sponsoring-report",
     "status": "down",
     "uptime": "98.63%",
-    "uptimeDay": "99.60%",
-    "uptimeWeek": "99.64%",
-    "uptimeMonth": "99.87%",
+    "uptimeDay": "97.60%",
+    "uptimeWeek": "99.36%",
+    "uptimeMonth": "99.81%",
     "uptimeYear": "98.63%",
     "time": 4387,
     "timeDay": 0,
@@ -957,7 +958,7 @@
       "2026-11-11": 162,
       "2026-12-16": 20,
       "2026-12-26": 30,
-      "2026-12-28": 6
+      "2026-12-28": 35
     }
   },
   {
@@ -1126,17 +1127,17 @@
     "url": "https://ubuntu-release.kpi.ubuntu.com",
     "icon": "https://icons.duckduckgo.com/ip3/ubuntu-release.kpi.ubuntu.com.ico",
     "slug": "ubuntu-metrics",
-    "status": "down",
-    "uptime": "97.30%",
-    "uptimeDay": "99.83%",
-    "uptimeWeek": "99.46%",
-    "uptimeMonth": "99.80%",
-    "uptimeYear": "97.30%",
-    "time": 3337,
-    "timeDay": 0,
-    "timeWeek": 5999,
-    "timeMonth": 7597,
-    "timeYear": 3337,
+    "status": "up",
+    "uptime": "97.29%",
+    "uptimeDay": "97.88%",
+    "uptimeWeek": "99.18%",
+    "uptimeMonth": "99.74%",
+    "uptimeYear": "97.29%",
+    "time": 3348,
+    "timeDay": 6849,
+    "timeWeek": 6076,
+    "timeMonth": 7579,
+    "timeYear": 3348,
     "dailyMinutesDown": {
       "2026-05-01": 615,
       "2026-05-02": 118,
@@ -1160,7 +1161,7 @@
       "2026-12-21": 32,
       "2026-12-26": 24,
       "2026-12-25": 28,
-      "2026-12-28": 2
+      "2026-12-28": 31
     }
   },
   {
