@@ -862,17 +862,17 @@
     "url": "http://packages.ubuntu.com/",
     "icon": "https://icons.duckduckgo.com/ip3/packages.ubuntu.com.ico",
     "slug": "packages",
-    "status": "down",
+    "status": "up",
     "uptime": "98.02%",
-    "uptimeDay": "99.70%",
-    "uptimeWeek": "99.61%",
-    "uptimeMonth": "99.86%",
+    "uptimeDay": "99.55%",
+    "uptimeWeek": "99.59%",
+    "uptimeMonth": "99.85%",
     "uptimeYear": "98.02%",
-    "time": 6163,
-    "timeDay": 15887,
-    "timeWeek": 10427,
-    "timeMonth": 13319,
-    "timeYear": 6163,
+    "time": 6183,
+    "timeDay": 15216,
+    "timeWeek": 10801,
+    "timeMonth": 13343,
+    "timeYear": 6183,
     "dailyMinutesDown": {
       "2026-03-13": 30,
       "2026-03-28": 198,
@@ -916,7 +916,7 @@
       "2026-11-11": 164,
       "2026-12-20": 23,
       "2026-12-26": 35,
-      "2026-12-28": 4
+      "2026-12-28": 7
     }
   },
   {
