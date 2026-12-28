@@ -684,17 +684,17 @@
     "url": "https://launchpad-retracer.ubuntu.com/",
     "icon": "https://icons.duckduckgo.com/ip3/launchpad-retracer.ubuntu.com.ico",
     "slug": "lp-retracers",
-    "status": "down",
+    "status": "up",
     "uptime": "96.61%",
-    "uptimeDay": "98.43%",
-    "uptimeWeek": "99.13%",
+    "uptimeDay": "98.36%",
+    "uptimeWeek": "99.12%",
     "uptimeMonth": "99.80%",
     "uptimeYear": "96.61%",
-    "time": 3656,
-    "timeDay": 0,
-    "timeWeek": 5781,
-    "timeMonth": 8539,
-    "timeYear": 3656,
+    "time": 3646,
+    "timeDay": 619,
+    "timeWeek": 5265,
+    "timeMonth": 8319,
+    "timeYear": 3646,
     "dailyMinutesDown": {
       "2026-05-02": 57,
       "2026-05-03": 832,
@@ -724,7 +724,7 @@
       "2026-12-23": 15,
       "2026-12-26": 42,
       "2026-12-25": 7,
-      "2026-12-28": 23
+      "2026-12-28": 24
     }
   },
   {
@@ -864,17 +864,17 @@
     "url": "http://packages.ubuntu.com/",
     "icon": "https://icons.duckduckgo.com/ip3/packages.ubuntu.com.ico",
     "slug": "packages",
-    "status": "down",
+    "status": "up",
     "uptime": "98.01%",
-    "uptimeDay": "97.27%",
-    "uptimeWeek": "99.26%",
+    "uptimeDay": "97.21%",
+    "uptimeWeek": "99.25%",
     "uptimeMonth": "99.78%",
     "uptimeYear": "98.01%",
-    "time": 6183,
-    "timeDay": 14545,
-    "timeWeek": 10565,
-    "timeMonth": 13558,
-    "timeYear": 6183,
+    "time": 6171,
+    "timeDay": 7753,
+    "timeWeek": 9692,
+    "timeMonth": 13315,
+    "timeYear": 6171,
     "dailyMinutesDown": {
       "2026-03-13": 30,
       "2026-03-28": 198,
@@ -918,7 +918,7 @@
       "2026-11-11": 164,
       "2026-12-20": 23,
       "2026-12-26": 35,
-      "2026-12-28": 39
+      "2026-12-28": 40
     }
   },
   {
@@ -926,17 +926,17 @@
     "url": "http://sponsoring-reports.ubuntu.com/",
     "icon": "https://icons.duckduckgo.com/ip3/sponsoring-reports.ubuntu.com.ico",
     "slug": "sponsoring-report",
-    "status": "down",
+    "status": "up",
     "uptime": "98.63%",
-    "uptimeDay": "97.60%",
-    "uptimeWeek": "99.36%",
-    "uptimeMonth": "99.81%",
+    "uptimeDay": "97.53%",
+    "uptimeWeek": "99.35%",
+    "uptimeMonth": "99.80%",
     "uptimeYear": "98.63%",
-    "time": 4387,
-    "timeDay": 0,
-    "timeWeek": 7712,
-    "timeMonth": 9588,
-    "timeYear": 4387,
+    "time": 4377,
+    "timeDay": 1225,
+    "timeWeek": 6991,
+    "timeMonth": 9368,
+    "timeYear": 4377,
     "dailyMinutesDown": {
       "2026-05-01": 27,
       "2026-05-02": 121,
@@ -958,7 +958,7 @@
       "2026-11-11": 162,
       "2026-12-16": 20,
       "2026-12-26": 30,
-      "2026-12-28": 35
+      "2026-12-28": 36
     }
   },
   {
