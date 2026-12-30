@@ -684,17 +684,17 @@
     "url": "https://launchpad-retracer.ubuntu.com/",
     "icon": "https://icons.duckduckgo.com/ip3/launchpad-retracer.ubuntu.com.ico",
     "slug": "lp-retracers",
-    "status": "down",
+    "status": "up",
     "uptime": "96.62%",
-    "uptimeDay": "99.89%",
-    "uptimeWeek": "99.11%",
+    "uptimeDay": "99.62%",
+    "uptimeWeek": "99.07%",
     "uptimeMonth": "99.79%",
     "uptimeYear": "96.62%",
-    "time": 3637,
-    "timeDay": 634,
-    "timeWeek": 5268,
-    "timeMonth": 7622,
-    "timeYear": 3637,
+    "time": 3628,
+    "timeDay": 693,
+    "timeWeek": 4857,
+    "timeMonth": 7437,
+    "timeYear": 3628,
     "dailyMinutesDown": {
       "2026-05-02": 57,
       "2026-05-03": 832,
@@ -725,7 +725,7 @@
       "2026-12-26": 42,
       "2026-12-25": 7,
       "2026-12-28": 24,
-      "2026-12-30": 2
+      "2026-12-30": 6
     }
   },
   {
