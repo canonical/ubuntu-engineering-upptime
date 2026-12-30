@@ -926,17 +926,17 @@
     "url": "http://sponsoring-reports.ubuntu.com/",
     "icon": "https://icons.duckduckgo.com/ip3/sponsoring-reports.ubuntu.com.ico",
     "slug": "sponsoring-report",
-    "status": "down",
+    "status": "up",
     "uptime": "98.63%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "99.34%",
-    "uptimeMonth": "99.80%",
+    "uptimeDay": "99.42%",
+    "uptimeWeek": "99.27%",
+    "uptimeMonth": "99.78%",
     "uptimeYear": "98.63%",
-    "time": 4368,
-    "timeDay": 1257,
-    "timeWeek": 6913,
-    "timeMonth": 9034,
-    "timeYear": 4368,
+    "time": 4358,
+    "timeDay": 1224,
+    "timeWeek": 6341,
+    "timeMonth": 8833,
+    "timeYear": 4358,
     "dailyMinutesDown": {
       "2026-05-01": 27,
       "2026-05-02": 121,
@@ -959,7 +959,7 @@
       "2026-12-16": 20,
       "2026-12-26": 30,
       "2026-12-28": 36,
-      "2026-12-30": 1
+      "2026-12-30": 8
     }
   },
   {
