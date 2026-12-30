@@ -1,7 +1,7 @@
 url: https://geoname-lookup.ubuntu.com/
-status: down
-code: 503
-responseTime: 2213
-lastUpdated: 2026-12-30T09:28:02.712Z
+status: up
+code: 200
+responseTime: 7150
+lastUpdated: 2026-12-30T09:34:17.689Z
 startTime: 2026-03-13T19:43:24.619Z
 generator: Upptime <https://github.com/upptime/upptime>
