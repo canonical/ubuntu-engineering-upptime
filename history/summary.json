@@ -600,17 +600,17 @@
     "url": "https://geoname-lookup.ubuntu.com/",
     "icon": "https://icons.duckduckgo.com/ip3/geoname-lookup.ubuntu.com.ico",
     "slug": "geonames",
-    "status": "down",
+    "status": "up",
     "uptime": "94.31%",
-    "uptimeDay": "99.93%",
-    "uptimeWeek": "99.25%",
-    "uptimeMonth": "99.78%",
+    "uptimeDay": "99.56%",
+    "uptimeWeek": "99.20%",
+    "uptimeMonth": "99.76%",
     "uptimeYear": "94.31%",
-    "time": 3000,
-    "timeDay": 1424,
-    "timeWeek": 4768,
-    "timeMonth": 7847,
-    "timeYear": 3000,
+    "time": 3010,
+    "timeDay": 3333,
+    "timeWeek": 4951,
+    "timeMonth": 7832,
+    "timeYear": 3010,
     "dailyMinutesDown": {
       "2026-03-16": 20,
       "2026-03-23": 23,
@@ -677,7 +677,7 @@
       "2026-12-23": 20,
       "2026-12-26": 42,
       "2026-12-25": 12,
-      "2026-12-30": 1
+      "2026-12-30": 6
     }
   },
   {
@@ -687,9 +687,9 @@
     "slug": "lp-retracers",
     "status": "up",
     "uptime": "96.63%",
-    "uptimeDay": "99.49%",
-    "uptimeWeek": "99.05%",
-    "uptimeMonth": "99.78%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "99.12%",
+    "uptimeMonth": "99.80%",
     "uptimeYear": "96.63%",
     "time": 3624,
     "timeDay": 1829,
@@ -725,8 +725,7 @@
       "2026-12-23": 15,
       "2026-12-26": 42,
       "2026-12-25": 7,
-      "2026-12-28": 24,
-      "2026-12-30": 7
+      "2026-12-28": 24
     }
   },
   {
