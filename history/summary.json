@@ -1078,17 +1078,17 @@
     "url": "https://transitions.ubuntu.com/",
     "icon": "https://icons.duckduckgo.com/ip3/transitions.ubuntu.com.ico",
     "slug": "transitions-tracker",
-    "status": "down",
+    "status": "up",
     "uptime": "97.19%",
-    "uptimeDay": "99.95%",
-    "uptimeWeek": "99.24%",
-    "uptimeMonth": "99.71%",
+    "uptimeDay": "99.61%",
+    "uptimeWeek": "99.19%",
+    "uptimeMonth": "99.70%",
     "uptimeYear": "97.19%",
-    "time": 3395,
-    "timeDay": 618,
-    "timeWeek": 4141,
-    "timeMonth": 7651,
-    "timeYear": 3395,
+    "time": 3387,
+    "timeDay": 716,
+    "timeWeek": 3725,
+    "timeMonth": 7443,
+    "timeYear": 3387,
     "dailyMinutesDown": {
       "2026-05-02": 56,
       "2026-05-03": 831,
@@ -1120,7 +1120,7 @@
       "2026-12-21": 36,
       "2026-12-26": 43,
       "2026-12-25": 33,
-      "2026-12-30": 1
+      "2026-12-30": 6
     }
   },
   {
