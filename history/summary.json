@@ -6,9 +6,9 @@
     "slug": "appstream",
     "status": "down",
     "uptime": "80.56%",
-    "uptimeDay": "65.26%",
-    "uptimeWeek": "95.04%",
-    "uptimeMonth": "98.86%",
+    "uptimeDay": "64.85%",
+    "uptimeWeek": "94.98%",
+    "uptimeMonth": "98.84%",
     "uptimeYear": "80.56%",
     "time": 6515,
     "timeDay": 1524,
@@ -78,7 +78,7 @@
       "2026-10-16": 1440,
       "2026-10-15": 754,
       "2026-11-11": 354,
-      "2026-12-30": 500
+      "2026-12-30": 506
     }
   },
   {
@@ -687,9 +687,9 @@
     "slug": "lp-retracers",
     "status": "down",
     "uptime": "96.62%",
-    "uptimeDay": "96.77%",
-    "uptimeWeek": "98.81%",
-    "uptimeMonth": "99.69%",
+    "uptimeDay": "96.36%",
+    "uptimeWeek": "98.76%",
+    "uptimeMonth": "99.68%",
     "uptimeYear": "96.62%",
     "time": 3674,
     "timeDay": 5435,
@@ -726,7 +726,7 @@
       "2026-12-26": 42,
       "2026-12-25": 7,
       "2026-12-28": 24,
-      "2026-12-30": 47
+      "2026-12-30": 53
     }
   },
   {
@@ -736,9 +736,9 @@
     "slug": "manpages",
     "status": "down",
     "uptime": "93.70%",
-    "uptimeDay": "98.82%",
-    "uptimeWeek": "99.20%",
-    "uptimeMonth": "94.41%",
+    "uptimeDay": "98.41%",
+    "uptimeWeek": "99.14%",
+    "uptimeMonth": "94.40%",
     "uptimeYear": "93.70%",
     "time": 4477,
     "timeDay": 624,
@@ -800,7 +800,7 @@
       "2026-12-26": 42,
       "2026-12-25": 2,
       "2026-12-28": 19,
-      "2026-12-30": 17
+      "2026-12-30": 23
     }
   },
   {
@@ -808,19 +808,19 @@
     "url": "https://merges.ubuntu.com/",
     "icon": "https://icons.duckduckgo.com/ip3/merges.ubuntu.com.ico",
     "slug": "merge-o-matic",
-    "status": "up",
-    "uptime": "97.33%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "99.60%",
+    "status": "down",
+    "uptime": "97.34%",
+    "uptimeDay": "99.91%",
+    "uptimeWeek": "99.59%",
     "uptimeMonth": "99.80%",
-    "uptimeYear": "97.33%",
+    "uptimeYear": "97.34%",
     "time": 4011,
     "timeDay": 720,
     "timeWeek": 6296,
     "timeMonth": 6639,
     "timeYear": 4011,
     "dailyMinutesDown": {
-      "2026-03-16": 219,
+      "2026-03-16": 189,
       "2026-03-17": 144,
       "2026-03-18": 154,
       "2026-03-19": 478,
@@ -859,7 +859,8 @@
       "2026-10-23": 93,
       "2026-11-11": 165,
       "2026-12-21": 46,
-      "2026-12-26": 40
+      "2026-12-26": 40,
+      "2026-12-30": 1
     }
   },
   {
@@ -931,9 +932,9 @@
     "slug": "sponsoring-report",
     "status": "down",
     "uptime": "98.63%",
-    "uptimeDay": "99.94%",
-    "uptimeWeek": "99.34%",
-    "uptimeMonth": "99.80%",
+    "uptimeDay": "99.52%",
+    "uptimeWeek": "99.28%",
+    "uptimeMonth": "99.79%",
     "uptimeYear": "98.63%",
     "time": 4358,
     "timeDay": 1224,
@@ -962,7 +963,7 @@
       "2026-12-16": 20,
       "2026-12-26": 30,
       "2026-12-28": 36,
-      "2026-12-30": 1
+      "2026-12-30": 7
     }
   },
   {
@@ -1221,9 +1222,9 @@
     "slug": "upki-mirror",
     "status": "down",
     "uptime": "86.14%",
-    "uptimeDay": "99.95%",
-    "uptimeWeek": "99.49%",
-    "uptimeMonth": "99.68%",
+    "uptimeDay": "99.53%",
+    "uptimeWeek": "99.43%",
+    "uptimeMonth": "99.67%",
     "uptimeYear": "86.14%",
     "time": 4412,
     "timeDay": 746,
@@ -1296,7 +1297,7 @@
       "2026-12-21": 30,
       "2026-12-26": 27,
       "2026-12-25": 23,
-      "2026-12-30": 1
+      "2026-12-30": 7
     }
   },
   {
