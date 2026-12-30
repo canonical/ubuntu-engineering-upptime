@@ -6,8 +6,8 @@
     "slug": "appstream",
     "status": "down",
     "uptime": "80.59%",
-    "uptimeDay": "72.94%",
-    "uptimeWeek": "96.13%",
+    "uptimeDay": "72.78%",
+    "uptimeWeek": "96.11%",
     "uptimeMonth": "99.11%",
     "uptimeYear": "80.59%",
     "time": 6515,
@@ -78,7 +78,7 @@
       "2026-10-16": 1440,
       "2026-10-15": 754,
       "2026-11-11": 354,
-      "2026-12-30": 390
+      "2026-12-30": 392
     }
   },
   {
@@ -685,17 +685,17 @@
     "url": "https://launchpad-retracer.ubuntu.com/",
     "icon": "https://icons.duckduckgo.com/ip3/launchpad-retracer.ubuntu.com.ico",
     "slug": "lp-retracers",
-    "status": "down",
+    "status": "up",
     "uptime": "96.63%",
-    "uptimeDay": "98.73%",
-    "uptimeWeek": "99.09%",
-    "uptimeMonth": "99.76%",
+    "uptimeDay": "98.62%",
+    "uptimeWeek": "99.08%",
+    "uptimeMonth": "99.75%",
     "uptimeYear": "96.63%",
-    "time": 3624,
-    "timeDay": 1829,
-    "timeWeek": 4378,
-    "timeMonth": 7207,
-    "timeYear": 3624,
+    "time": 3674,
+    "timeDay": 5435,
+    "timeWeek": 5569,
+    "timeMonth": 7524,
+    "timeYear": 3674,
     "dailyMinutesDown": {
       "2026-05-02": 57,
       "2026-05-03": 832,
@@ -726,7 +726,7 @@
       "2026-12-26": 42,
       "2026-12-25": 7,
       "2026-12-28": 24,
-      "2026-12-30": 18
+      "2026-12-30": 20
     }
   },
   {
@@ -734,17 +734,17 @@
     "url": "https://manpages.ubuntu.com/",
     "icon": "https://icons.duckduckgo.com/ip3/manpages.ubuntu.com.ico",
     "slug": "manpages",
-    "status": "down",
+    "status": "up",
     "uptime": "93.70%",
-    "uptimeDay": "99.01%",
-    "uptimeWeek": "99.23%",
-    "uptimeMonth": "94.42%",
+    "uptimeDay": "98.90%",
+    "uptimeWeek": "99.21%",
+    "uptimeMonth": "94.41%",
     "uptimeYear": "93.70%",
-    "time": 4487,
-    "timeDay": 744,
-    "timeWeek": 4642,
-    "timeMonth": 9368,
-    "timeYear": 4487,
+    "time": 4477,
+    "timeDay": 624,
+    "timeWeek": 4182,
+    "timeMonth": 9184,
+    "timeYear": 4477,
     "dailyMinutesDown": {
       "2026-03-16": 295,
       "2026-03-17": 1035,
@@ -800,7 +800,7 @@
       "2026-12-26": 42,
       "2026-12-25": 2,
       "2026-12-28": 19,
-      "2026-12-30": 14
+      "2026-12-30": 16
     }
   },
   {
@@ -867,17 +867,17 @@
     "url": "http://packages.ubuntu.com/",
     "icon": "https://icons.duckduckgo.com/ip3/packages.ubuntu.com.ico",
     "slug": "packages",
-    "status": "down",
+    "status": "up",
     "uptime": "98.02%",
-    "uptimeDay": "99.63%",
-    "uptimeWeek": "99.20%",
+    "uptimeDay": "99.53%",
+    "uptimeWeek": "99.19%",
     "uptimeMonth": "99.76%",
     "uptimeYear": "98.02%",
-    "time": 6164,
-    "timeDay": 3444,
-    "timeWeek": 9434,
-    "timeMonth": 13005,
-    "timeYear": 6164,
+    "time": 6154,
+    "timeDay": 2831,
+    "timeWeek": 8778,
+    "timeMonth": 12801,
+    "timeYear": 6154,
     "dailyMinutesDown": {
       "2026-03-13": 30,
       "2026-03-28": 198,
@@ -922,7 +922,7 @@
       "2026-12-20": 23,
       "2026-12-26": 35,
       "2026-12-28": 40,
-      "2026-12-30": 5
+      "2026-12-30": 7
     }
   },
   {
