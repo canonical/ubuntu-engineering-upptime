@@ -1,7 +1,7 @@
 url: https://debuginfod.ubuntu.com/health
-status: up
-code: 200
-responseTime: 24360
-lastUpdated: 2026-12-31T15:58:49.325Z
+status: down
+code: 0
+responseTime: 0
+lastUpdated: 2026-12-31T16:24:59.273Z
 startTime: 2026-10-20T12:34:49.050Z
 generator: Upptime <https://github.com/upptime/upptime>
