@@ -5,11 +5,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/appstream.ubuntu.com.ico",
     "slug": "appstream",
     "status": "down",
-    "uptime": "80.21%",
+    "uptime": "80.09%",
     "uptimeDay": "0.00%",
-    "uptimeWeek": "76.61%",
-    "uptimeMonth": "94.62%",
-    "uptimeYear": "80.21%",
+    "uptimeWeek": "70.27%",
+    "uptimeMonth": "93.16%",
+    "uptimeYear": "80.09%",
     "time": 6515,
     "timeDay": 0,
     "timeWeek": 3869,
@@ -78,7 +78,7 @@
       "2026-10-16": 1440,
       "2026-10-15": 754,
       "2026-11-11": 354,
-      "2027-01-01": 152,
+      "2027-01-01": 790,
       "2026-12-31": 1440,
       "2026-12-30": 766
     }
@@ -89,11 +89,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/autopkgtest.ubuntu.com.ico",
     "slug": "autopkgtest",
     "status": "up",
-    "uptime": "48.89%",
+    "uptime": "48.97%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.21%",
-    "uptimeYear": "48.89%",
+    "uptimeYear": "48.97%",
     "time": 2206,
     "timeDay": 1299,
     "timeWeek": 1046,
@@ -285,11 +285,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/autopkgtest.staging.ubuntu.com.ico",
     "slug": "autopkgtest-staging",
     "status": "up",
-    "uptime": "54.39%",
+    "uptime": "54.46%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.48%",
-    "uptimeYear": "54.39%",
+    "uptimeYear": "54.46%",
     "time": 1152,
     "timeDay": 1397,
     "timeWeek": 1243,
@@ -505,12 +505,12 @@
     "url": "https://debuginfod.ubuntu.com/health",
     "icon": "https://icons.duckduckgo.com/ip3/debuginfod.ubuntu.com.ico",
     "slug": "debug-info-d",
-    "status": "up",
-    "uptime": "98.13%",
-    "uptimeDay": "32.30%",
-    "uptimeWeek": "85.87%",
-    "uptimeMonth": "96.71%",
-    "uptimeYear": "98.13%",
+    "status": "down",
+    "uptime": "98.10%",
+    "uptimeDay": "73.26%",
+    "uptimeWeek": "85.38%",
+    "uptimeMonth": "96.60%",
+    "uptimeYear": "98.10%",
     "time": 6249,
     "timeDay": 11561,
     "timeWeek": 9200,
@@ -525,7 +525,8 @@
       "2026-12-26": 42,
       "2026-12-25": 17,
       "2026-12-31": 1127,
-      "2026-12-30": 238
+      "2026-12-30": 238,
+      "2027-01-01": 49
     }
   },
   {
@@ -566,11 +567,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/geoip.ubuntu.com.ico",
     "slug": "geo-ip",
     "status": "up",
-    "uptime": "93.65%",
+    "uptime": "93.66%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "93.65%",
+    "uptimeYear": "93.66%",
     "time": 466,
     "timeDay": 563,
     "timeWeek": 441,
@@ -605,11 +606,11 @@
     "url": "https://geoname-lookup.ubuntu.com/",
     "icon": "https://icons.duckduckgo.com/ip3/geoname-lookup.ubuntu.com.ico",
     "slug": "geonames",
-    "status": "up",
+    "status": "down",
     "uptime": "94.01%",
-    "uptimeDay": "30.14%",
-    "uptimeWeek": "85.49%",
-    "uptimeMonth": "96.56%",
+    "uptimeDay": "71.71%",
+    "uptimeWeek": "85.09%",
+    "uptimeMonth": "96.47%",
     "uptimeYear": "94.01%",
     "time": 3070,
     "timeDay": 6959,
@@ -684,7 +685,7 @@
       "2026-12-25": 12,
       "2026-12-31": 1153,
       "2026-12-30": 250,
-      "2027-01-01": 4
+      "2027-01-01": 44
     }
   },
   {
@@ -692,11 +693,11 @@
     "url": "https://launchpad-retracer.ubuntu.com/",
     "icon": "https://icons.duckduckgo.com/ip3/launchpad-retracer.ubuntu.com.ico",
     "slug": "lp-retracers",
-    "status": "up",
+    "status": "down",
     "uptime": "96.30%",
-    "uptimeDay": "30.48%",
-    "uptimeWeek": "84.74%",
-    "uptimeMonth": "96.45%",
+    "uptimeDay": "72.10%",
+    "uptimeWeek": "84.35%",
+    "uptimeMonth": "96.36%",
     "uptimeYear": "96.30%",
     "time": 3684,
     "timeDay": 5346,
@@ -734,7 +735,8 @@
       "2026-12-25": 7,
       "2026-12-28": 24,
       "2026-12-30": 312,
-      "2026-12-31": 1153
+      "2026-12-31": 1153,
+      "2027-01-01": 39
     }
   },
   {
@@ -742,11 +744,11 @@
     "url": "https://manpages.ubuntu.com/",
     "icon": "https://icons.duckduckgo.com/ip3/manpages.ubuntu.com.ico",
     "slug": "manpages",
-    "status": "up",
+    "status": "down",
     "uptime": "93.38%",
-    "uptimeDay": "28.23%",
-    "uptimeWeek": "84.81%",
-    "uptimeMonth": "91.10%",
+    "uptimeDay": "70.18%",
+    "uptimeWeek": "84.46%",
+    "uptimeMonth": "91.02%",
     "uptimeYear": "93.38%",
     "time": 4524,
     "timeDay": 10956,
@@ -810,7 +812,7 @@
       "2026-12-28": 19,
       "2026-12-30": 283,
       "2026-12-31": 1170,
-      "2027-01-01": 15
+      "2027-01-01": 50
     }
   },
   {
@@ -818,11 +820,11 @@
     "url": "https://merges.ubuntu.com/",
     "icon": "https://icons.duckduckgo.com/ip3/merges.ubuntu.com.ico",
     "slug": "merge-o-matic",
-    "status": "up",
+    "status": "down",
     "uptime": "97.06%",
-    "uptimeDay": "29.30%",
-    "uptimeWeek": "85.41%",
-    "uptimeMonth": "96.54%",
+    "uptimeDay": "71.69%",
+    "uptimeWeek": "85.13%",
+    "uptimeMonth": "96.47%",
     "uptimeYear": "97.06%",
     "time": 4082,
     "timeDay": 11563,
@@ -830,7 +832,7 @@
     "timeMonth": 7107,
     "timeYear": 4082,
     "dailyMinutesDown": {
-      "2026-03-17": 144,
+      "2026-03-17": 113,
       "2026-03-18": 154,
       "2026-03-19": 478,
       "2026-03-20": 470,
@@ -871,7 +873,7 @@
       "2026-12-26": 40,
       "2026-12-31": 1156,
       "2026-12-30": 261,
-      "2027-01-01": 15
+      "2027-01-01": 43
     }
   },
   {
@@ -879,11 +881,11 @@
     "url": "http://packages.ubuntu.com/",
     "icon": "https://icons.duckduckgo.com/ip3/packages.ubuntu.com.ico",
     "slug": "packages",
-    "status": "up",
+    "status": "down",
     "uptime": "97.69%",
-    "uptimeDay": "29.16%",
-    "uptimeWeek": "85.12%",
-    "uptimeMonth": "96.52%",
+    "uptimeDay": "71.98%",
+    "uptimeWeek": "84.90%",
+    "uptimeMonth": "96.47%",
     "uptimeYear": "97.69%",
     "time": 6154,
     "timeDay": 6102,
@@ -935,7 +937,8 @@
       "2026-12-26": 35,
       "2026-12-28": 40,
       "2026-12-31": 1173,
-      "2026-12-30": 252
+      "2026-12-30": 252,
+      "2027-01-01": 22
     }
   },
   {
@@ -943,11 +946,11 @@
     "url": "http://sponsoring-reports.ubuntu.com/",
     "icon": "https://icons.duckduckgo.com/ip3/sponsoring-reports.ubuntu.com.ico",
     "slug": "sponsoring-report",
-    "status": "up",
+    "status": "down",
     "uptime": "98.30%",
-    "uptimeDay": "30.31%",
-    "uptimeWeek": "85.24%",
-    "uptimeMonth": "96.56%",
+    "uptimeDay": "73.57%",
+    "uptimeWeek": "85.08%",
+    "uptimeMonth": "96.52%",
     "uptimeYear": "98.30%",
     "time": 4426,
     "timeDay": 10016,
@@ -978,7 +981,7 @@
       "2026-12-28": 36,
       "2026-12-31": 1137,
       "2026-12-30": 266,
-      "2027-01-01": 19
+      "2027-01-01": 35
     }
   },
   {
@@ -1098,11 +1101,11 @@
     "url": "https://transitions.ubuntu.com/",
     "icon": "https://icons.duckduckgo.com/ip3/transitions.ubuntu.com.ico",
     "slug": "transitions-tracker",
-    "status": "up",
+    "status": "down",
     "uptime": "96.88%",
-    "uptimeDay": "29.60%",
-    "uptimeWeek": "85.44%",
-    "uptimeMonth": "96.53%",
+    "uptimeDay": "73.19%",
+    "uptimeWeek": "85.33%",
+    "uptimeMonth": "96.51%",
     "uptimeYear": "96.88%",
     "time": 3428,
     "timeDay": 6820,
@@ -1142,7 +1145,7 @@
       "2026-12-25": 33,
       "2026-12-31": 1147,
       "2026-12-30": 226,
-      "2027-01-01": 19
+      "2027-01-01": 30
     }
   },
   {
@@ -1150,11 +1153,11 @@
     "url": "https://ubuntu-release.kpi.ubuntu.com",
     "icon": "https://icons.duckduckgo.com/ip3/ubuntu-release.kpi.ubuntu.com.ico",
     "slug": "ubuntu-metrics",
-    "status": "up",
+    "status": "down",
     "uptime": "97.00%",
-    "uptimeDay": "32.25%",
-    "uptimeWeek": "85.49%",
-    "uptimeMonth": "96.59%",
+    "uptimeDay": "76.19%",
+    "uptimeWeek": "85.43%",
+    "uptimeMonth": "96.57%",
     "uptimeYear": "97.00%",
     "time": 3333,
     "timeDay": 2632,
@@ -1186,7 +1189,8 @@
       "2026-12-25": 28,
       "2026-12-28": 31,
       "2026-12-31": 1128,
-      "2026-12-30": 252
+      "2026-12-30": 252,
+      "2027-01-01": 6
     }
   },
   {
@@ -1240,12 +1244,12 @@
     "url": "https://upki.ubuntu.com/intermediates/manifest.json",
     "icon": "https://icons.duckduckgo.com/ip3/upki.ubuntu.com.ico",
     "slug": "upki-mirror",
-    "status": "up",
-    "uptime": "85.87%",
-    "uptimeDay": "30.79%",
-    "uptimeWeek": "85.46%",
+    "status": "down",
+    "uptime": "85.89%",
+    "uptimeDay": "75.09%",
+    "uptimeWeek": "85.45%",
     "uptimeMonth": "96.45%",
-    "uptimeYear": "85.87%",
+    "uptimeYear": "85.89%",
     "time": 4389,
     "timeDay": 784,
     "timeWeek": 6150,
@@ -1318,7 +1322,8 @@
       "2026-12-26": 27,
       "2026-12-25": 23,
       "2026-12-31": 1149,
-      "2026-12-30": 266
+      "2026-12-30": 266,
+      "2027-01-01": 1
     }
   },
   {
